@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">松田茶饮项目个人职责</title>
+  <desc id="desc">个人中心模块、视觉资源、文档演示与跨模块联调四项职责。</desc>
+  <rect width="1200" height="700" rx="28" fill="#fff8ee"/>
+  <circle cx="1030" cy="90" r="180" fill="#f2b363" opacity=".18"/>
+  <circle cx="120" cy="620" r="210" fill="#0d746f" opacity=".08"/>
+  <text x="72" y="88" fill="#b36a16" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" letter-spacing="3">TEAM PROJECT · PERSONAL SCOPE</text>
+  <text x="72" y="145" fill="#23313d" font-family="Microsoft YaHei, sans-serif" font-size="42" font-weight="700">我的个人职责</text>
+  <g font-family="Microsoft YaHei, sans-serif">
+    <rect x="72" y="225" width="490" height="145" rx="22" fill="#173746"/>
+    <text x="108" y="275" fill="#7bd9cf" font-size="20" font-weight="700">01 · HARMONYOS</text>
+    <text x="108" y="318" fill="#fff" font-size="29" font-weight="700">个人中心模块</text>
+    <text x="108" y="349" fill="#b8d3d9" font-size="17">用户卡片 · 功能入口 · 关于我们弹窗</text>
+
+    <rect x="600" y="225" width="490" height="145" rx="22" fill="#d6872c"/>
+    <text x="636" y="275" fill="#ffe3bd" font-size="20" font-weight="700">02 · AUTOMATION</text>
+    <text x="636" y="318" fill="#fff" font-size="29" font-weight="700">24 张视觉资源</text>
+    <text x="636" y="349" fill="#fff1de" font-size="17">PowerShell + System.Drawing 批量生成</text>
+
+    <rect x="72" y="410" width="490" height="145" rx="22" fill="#fff"/>
+    <text x="108" y="460" fill="#0d746f" font-size="20" font-weight="700">03 · COMMUNICATION</text>
+    <text x="108" y="503" fill="#23313d" font-size="29" font-weight="700">文档与演示</text>
+    <text x="108" y="534" fill="#5f6f7c" font-size="17">项目报告 · Web 预览 · 录屏视频</text>
+
+    <rect x="600" y="410" width="490" height="145" rx="22" fill="#e6f2ef"/>
+    <text x="636" y="460" fill="#0d746f" font-size="20" font-weight="700">04 · COLLABORATION</text>
+    <text x="636" y="503" fill="#23313d" font-size="29" font-weight="700">跨模块联调</text>
+    <text x="636" y="534" fill="#5f6f7c" font-size="17">页面跳转 · 分类联动 · 购物车刷新</text>
+  </g>
+  <text x="72" y="638" fill="#697681" font-family="Microsoft YaHei, sans-serif" font-size="18">四人团队项目 · 本展示只记录个人明确承担的工作</text>
+</svg>
